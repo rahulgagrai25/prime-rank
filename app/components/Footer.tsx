@@ -61,7 +61,7 @@ const IconLinkedIn = () => (
 )
 
 const Footer = () => {
-  const currentYear = new Date().getFullYear()
+  // const currentYear = new Date().getFullYear()
 
   const quickLinks = [
     { name: 'Home', href: '/' },
@@ -280,7 +280,8 @@ const Footer = () => {
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-5">
 
           <p className="text-xs text-[#94A3B8] text-center sm:text-left">
-            © {currentYear} Prime Rank. All rights reserved.
+            {/* © {currentYear} Prime Rank. All rights reserved. */}
+            © 2026 Prime Rank. All rights reserved.
           </p>
 
           <ul className="flex flex-wrap justify-center items-center gap-4">
